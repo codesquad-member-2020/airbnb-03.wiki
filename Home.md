@@ -8,4 +8,4 @@ Welcome to the airbnb-03 wiki!
 - [모스 👽](https://github.com/kjoonk)
 
 ## API Documentation
-(dsd)[https://documenter.getpostman.com/view/10764927/SzmmUuWY?version=latest]
+!(https://documenter.getpostman.com/view/10764927/SzmmUuWY?version=latest)[api-documentation]
