@@ -6,31 +6,45 @@
 
 ## 🤖 컨벤션
 
-- ViewController는 코드로 구현
-- View는 XIB로 구현
-- 클래스당 파일 하나
+- ViewController는 코드로 구현한다.
+- View는 XIB로 구현하여 관리한다.
+- 클래스 하나에 파일 하나를 갖도록 한다.
+- class의 첫줄은 개행으로 유지한다. extension, struct는 개행없이 코드를 작성한다.
+- 함수의 파라미터가 2개가 넘어가면 파라미터마다 개행을 준다.
+
+  ```swift
+  stayListCollectionView.constraints(topAnchor: filterViewLayout.bottomAnchor,
+                                     leadingAnchor: view.leadingAnchor,
+                                     bottomAnchor: view..bottomAnchor,
+                                     trailingAnchor: view.trailingAnchor,
+                                     padding: .init(top: 12,
+                                                    left: 0,
+                                                    bottom: 0,
+                                                    right: 0))
+  ```
+
 
 ### 📂 폴더 구조
 
-기능단위로 폴더를 나눈다
+기능단위로 폴더를 나눈다.
  - Views/Models/ViewControllers
 
 ### ✅ PR 리뷰
 
-- dev-ios로 PR을 요청시에는 서로에게 review 요청
-- dev로 PR을 요청할 때 JK에게 review 요청
+- dev-ios로 PR을 요청시에는 서로에게 review 요청한다.
+- dev로 PR을 요청할 때 JK에게 review 요청한다.
 
 
 ### 💥 소스 충돌 방지
-아래와 같은 요소들은 수정 하기 전 상의
+아래와 같은 요소들은 수정 하기 전 상의한다.
 - 프로젝트 설정, info.plist, Assets
 - storyboard, XIB 수정
 
 
 ### 📑 이슈 관리
--  너무 크지 않게 이슈 생성 (충돌 방지)
--  이슈는 겹치지 않게 배정
+-  너무 크지 않게 이슈를 생성한다. (충돌 방지)
+-  이슈는 겹치지 않게 배정한다.
 
 
 ### ⏱ 마일 스톤
-- 기본적으로 ViewController 단위로 구현
+- 기본적으로 ViewController 단위로 마일스톤을 정한다.
