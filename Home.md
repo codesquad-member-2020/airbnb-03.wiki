@@ -1,5 +1,3 @@
-<br>
-
 ## TEAM
 
 - [Alex 🚌](https://github.com/haveagood)
