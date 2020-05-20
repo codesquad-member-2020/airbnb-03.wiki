@@ -1,4 +1,4 @@
-## 브랜치 관리규칙
+## Branch 관리 컨벤션
 
 - `master`: Code Freeze 때 릴리즈되는 브랜치
 - `dev`: 각 클래스 별 기능 완료 시 PR보내는 브랜치, default 브랜치로 설정
