@@ -12,3 +12,15 @@
 
 ## 📃 API Documentation
 [API Documentation](https://documenter.getpostman.com/view/10764927/SzmmUuWY?version=latest)
+<details markdown="1">
+<summary> API Self Version Control </summary>
+### 5.21
+- cities -> city 변경
+- states -> state 변경
+- thumbImages -> images 변경
+
+    
+</details>
+
+<details markdown="1">
+<summary>20.05.20 일일 스크럼</summary>
