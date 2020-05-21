@@ -121,6 +121,7 @@
     - AttributedString
     - Extension
     - Label을 Protocol로 추상화
+    - [PR#23](https://github.com/codesquad-member-2020/airbnb-03/pull/23)
 - 오늘 할 일
     - StayCell 마무리
 - 컨디션
@@ -132,7 +133,7 @@
 ### 모스 👽
 - 어제 한 일
     - StayList 검색 영역 구현
-    - [22](https://github.com/codesquad-member-2020/airbnb-03/pull/22)
+    - [PR#22](https://github.com/codesquad-member-2020/airbnb-03/pull/22)
 - 오늘 할 일
     - StayList 검색 영역 마무리
     - ViewModel
