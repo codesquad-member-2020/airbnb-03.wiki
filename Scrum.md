@@ -112,3 +112,61 @@
     - 아직 잘 모르겠습니다
     
 </details>
+
+<details markdown="1">
+<summary>20.05.21 일일 스크럼</summary>
+
+### Cory 🦊
+- 어제 한 일
+    - AttributedString
+    - Extension
+    - Label을 Protocol로 추상화
+- 오늘 할 일
+    - StayCell 마무리
+- 컨디션
+    - 어제 좀 늦게 잤지만, 컨디션 좋아염 😁
+- 고민거리
+    - 숙소 리스트에서 이미지가 스와이프가 되는거를 오늘 많이 고민할 것 같아요.
+    - 코드 컨벤션도 조금 고민을 해봐야할 것 같아요.
+
+### 모스 👽
+- 어제 한 일
+    - StayList 검색 영역 구현
+    - [22](https://github.com/codesquad-member-2020/airbnb-03/pull/22)
+- 오늘 할 일
+    - StayList 검색 영역 마무리
+    - ViewModel
+    - 다음 작업 Cory와 얘기
+- 컨디션
+    - 어제보단 좀더 낫 배드 😋
+- 고민거리
+    - 마일스톤을 지킬 수 있겠다?
+
+### Alex 🚌
+- 어제 한 일
+    - 데이터 변경 NewYork -> Seattle (Column이 더 많아서)
+    - 데이터 자르기
+        - 하나의 csv에 96개 이상의 column이 존재하는데, 각 table별로 필요한 column이 다르기 때문에, 개별 파일로 자르는 작업
+    - 데이터 INSERT
+        - csv파일을 table 형식에 맞춰서 집어넣는 작업
+- 오늘 할 일
+    - 데이터 INSERT 작업 이어서 할 예정입니다.
+    - 기능 개발(어제 못함) ⚒ -> main화면 출력하는 API 개발
+- 컨디션
+    - 굿굿
+- 고민거리
+    - csv를 정리하는게 생각보다 귀찮고 어렵다
+    - 2시까지 가야하나
+
+### Hamill 🏂
+- 어제 한 일
+    - airbnb csv 파일을 정제하였습니다
+    - AWS VPC, RDS 구현
+- 오늘 할 일
+    - main api 구현을 진행할 예정
+- 컨디션
+    - 낫 배드 🤑
+- 고민거리
+    - 😴 공부 시간을 많이 확보 못하고 있어서 잠을 줄여야 하나 노는 시간을 줄여야 하나 고민중
+    
+</details>
