@@ -27,8 +27,9 @@
 
 ### 📂 폴더 구조
 
-기능단위로 폴더를 나눈다.
- - Views/Models/ViewControllers
+- 기능단위로 폴더를 나눈다.
+  - Views/Models/ViewControllers
+- XIB를 사용한 뷰는 xib 파일과 swift 파일을 하나의 폴더에 넣는다.
 
 ### ✅ PR 리뷰
 
