@@ -19,6 +19,9 @@
 - cities -> city 변경
 - states -> state 변경
 - thumbImages -> images 변경
-
+### 5.25
+- citY -> city 오타 수정
+- 실제 api 요청 시 응답하는 json 데이터 삽입 (19개)
+- mock 데이터 문서 수정
     
 </details>
