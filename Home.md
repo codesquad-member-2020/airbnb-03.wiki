@@ -22,5 +22,7 @@
 ### 5.25
 - citY -> city 오타 수정
 - 실제 api 요청 시 응답하는 json 데이터 삽입 (19개), 변수명 순서가 조금 바뀜
-    
+### 5.27
+- detail 페이지 JSON 응답 형태가 많이 바뀜(알렉스님이 스크럼 때 바뀐 부분 전달)
+- main 페이지의 url parameter : priceMin, priceMax -> price_min, price_max 로 변경
 </details>
